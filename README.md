@@ -28,33 +28,10 @@ The repository does not redistribute chest X-ray images or radiologist gaze data
 
 `main.py` is the single entry point for both training and evaluation.
 
-### EGD-CXR
-
-```bash
-python main.py --config configs/egd_cxr.yaml
-```
-
-### SIIM-ACR
-
-```bash
-python main.py --config configs/siim_acr.yaml
-```
-
-The configuration files specify the dataset path, number of classes, training hyperparameters, and output directory.
-
-To evaluate a trained checkpoint without retraining:
-
-```bash
-python main.py --config configs/egd_cxr.yaml --mode test --checkpoint checkpoints/egd_cxr_best.pt
-```
-
-Replace the configuration and checkpoint paths as needed for SIIM-ACR.
 
 ## Results
 
-SwiGAT achieves the highest overall performance among the compared image-based and gaze-guided methods on both datasets.
-
-![SwiGAT result](fig/result.png) 
+![SwiGAT result](fig/perform.png) 
 
 The reported results are averaged over three runs with different random seeds.
 
